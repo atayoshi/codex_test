@@ -1,6 +1,4 @@
-// src/App.tsx
-import Demo from "./pharmaceutical_tracking_system";
-
+import ShipmentsPage from "./pages/ShipmentsPage";
 export default function App() {
-  return <Demo />;
+  return <ShipmentsPage />;
 }
