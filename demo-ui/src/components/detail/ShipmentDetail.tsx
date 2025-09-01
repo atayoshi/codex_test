@@ -29,7 +29,7 @@ export default function ShipmentDetail({ shipment, currentTime, onBack }: Props)
       </header>
 
       <div className="p-6">
-        <div className="grid grid-cols-2 gap-8">
+        <div className="grid grid-cols-3 gap-8">
           <div className="space-y-6">
             <div className="bg-white rounded-lg shadow-sm border p-6">
               <div className="flex items-center mb-4">
@@ -58,7 +58,7 @@ export default function ShipmentDetail({ shipment, currentTime, onBack }: Props)
             </div>
           </div>
 
-          <div className="space-y-6">
+          <div className="space-y-6 col-span-2">
             <div className="bg-white rounded-lg shadow-sm border p-6">
               <div className="flex items-center justify-between mb-4">
                 <div className="flex items-center">

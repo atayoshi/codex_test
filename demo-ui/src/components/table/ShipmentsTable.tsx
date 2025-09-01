@@ -2,7 +2,7 @@ import { Info } from "lucide-react";
 import type { Shipment } from "../../types/shipment";
 import StatusBadge from "../badges/StatusBadge";
 import TemperatureStatusBadge from "../badges/TemperatureStatusBadge";
-import StatusIcon from "../icons/StatusIcon";
+// import StatusIcon from "../icons/StatusIcon";
 
 type Props = { shipments: Shipment[]; onShowDetail: (s: Shipment) => void; };
 
@@ -26,7 +26,7 @@ export default function ShipmentsTable({ shipments, onShowDetail }: Props) {
               <td className="px-4 py-4 text-sm text-gray-600">{s.origin}</td>
               <td className="px-4 py-4 text-sm text-gray-600">{s.destination}</td>
               <td className="px-4 py-4 text-sm text-gray-600 flex items-center">
-                <StatusIcon status={s.status} />
+                {/* <StatusIcon status={s.status} /> */}
                 <span className="ml-2">{s.logistics}</span>
               </td>
               <td className="px-4 py-4 text-sm"><StatusBadge status={s.status} /></td>
